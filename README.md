@@ -1,14 +1,14 @@
 # 6 December 2026 in One Image
 
-[![news-image-20261206](https://img.shields.io/badge/news--image--20261206-entry-blue)](https://make.fun/c/news-image-20261206)
-[![rank](https://img.shields.io/badge/rank-awaiting%20judging-lightgrey)](https://make.fun/c/news-image-20261206)
-[![reward $100](https://img.shields.io/badge/reward-%24100-green)](https://make.fun/c/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Janetide/news-image-1206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Janetide/news-image-1206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 One image summing up the world's news of **Sunday 6 December 2026** — **49 verified stories**.
 
 ## The image
 
-`entry.png` (1024×1024 PNG, 123,422 bytes) packs the day into one frame:
+`entry.png` (1024×1024 PNG, 170,678 bytes) packs the day into one frame:
 
 - **3 headlines** — the US military executes Fort Hood gunman Nidal Hasan by firing squad (first in 65 years); a US F-16 goes down over the Strait of Hormuz as fires break out aboard five tankers; Bitcoin falls below $42,000 for the first time in three years.
 - **40 briefs** — Gaza's new storm, Ukraine's strike on the Redkino plant, the CIA on Iran and Cuba, Trump's 300% tariff warning, Nvidia's delayed filing, TSMC's fifth Arizona fab, the Anthropic/OpenAI crypto warning, Alibaba's Qwen4, and more.
